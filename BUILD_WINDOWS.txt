@@ -1,0 +1,27 @@
+HOW TO BUILD FOR WINDOWS
+========================
+
+Since you are currently on macOS, I cannot generate a Windows .exe file directly. 
+You must build it on a Windows machine.
+
+1. Copy the entire "docALB" folder to your Windows computer.
+
+2. Install Python on Windows (if not already installed).
+   Make sure to check "Add Python to PATH" during installation.
+
+3. Open "Command Prompt" or "PowerShell" and navigate to the folder:
+   cd path\to\docALB
+
+4. Install the required libraries:
+   pip install -r requirements.txt
+
+5. Build the executable:
+   pyinstaller --onefile --clean --name PERskripta script_translate_advanced.py
+
+6. The "PERskripta.exe" file will be created in the "dist" folder.
+
+7. Move "PERskripta.exe" to the main folder (where "English Manuals of Experiments" is).
+
+8. Run "PERskripta.exe".
+   IMPORTANT: Select "Option 3" first to regenerate the inventory file, 
+   as the file paths will be different on Windows.
